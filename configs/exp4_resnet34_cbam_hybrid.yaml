@@ -1,0 +1,15 @@
+amp: bf16
+batch_size: 16
+bce_weight: 0.5
+encoder: resnet34
+epochs: 300
+eta_min: 1.0e-06
+loss: hybrid
+lr: 0.0001
+name: exp4_resnet34_cbam_hybrid
+num_workers: 0
+pretrained: true
+seed: 42
+size: 384
+use_cbam: true
+weight_decay: 0.0001

@@ -1,0 +1,15 @@
+amp: bf16
+batch_size: 16
+bce_weight: 0.5
+encoder: unet
+epochs: 300
+eta_min: 1.0e-06
+loss: bce
+lr: 0.0001
+name: exp1_unet_bce
+num_workers: 0
+pretrained: false
+seed: 42
+size: 384
+use_cbam: false
+weight_decay: 0.0001
